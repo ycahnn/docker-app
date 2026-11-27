@@ -9,7 +9,7 @@
                           "Condition":  {
                                             "StringEquals":  {
                                                                  "token.actions.githubusercontent.com:aud":  "sts.amazonaws.com",
-                                                                 "token.actions.githubusercontent.com:sub":  "repo:ycahnn/docker-app:ref:refs/heads/main"
+                                                                 "token.actions.githubusercontent.com:sub":  "repo:ycahnn@104204689/docker-app@1439377417:ref:refs/heads/main"
                                                              }
                                         },
                           "Action":  "sts:AssumeRoleWithWebIdentity"
