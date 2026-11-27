@@ -4,3 +4,9 @@ npm-debug.log
 .gitignore
 Dockerfile
 .dockerignore
+
+terraform/
+*.tfstate
+*.tfstate.*
+trust-policy.json
+s3-policy.json

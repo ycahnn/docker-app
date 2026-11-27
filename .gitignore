@@ -1,0 +1,7 @@
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfplan
+trust-policy.json
+s3-policy.json
+terraform-trust-policy.json
